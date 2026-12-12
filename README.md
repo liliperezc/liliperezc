@@ -69,3 +69,4 @@ Data Analytics · Business Intelligence · Applied AI · Machine Learning · Sup
 
 - Location: Ottawa, Ontario, Canada
 - [LinkedIn](YOUR_LINKEDIN_URL)
+- lili.pereclavijo@gmail.com
